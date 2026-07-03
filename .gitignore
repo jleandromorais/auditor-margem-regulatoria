@@ -1,0 +1,18 @@
+# Outros stacks do projeto (não fazem parte deste repositório Python)
+frontend/
+auditoria-planilhas/
+
+# Python
+__pycache__/
+*.pyc
+
+# Planilhas e relatórios gerados/de teste
+*.xlsx
+*.csv
+!*.xlsx.example
+test_out.txt
+
+# Build do executável
+build/
+dist/
+*.spec
